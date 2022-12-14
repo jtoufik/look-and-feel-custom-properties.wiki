@@ -14,8 +14,7 @@ Ik ben begonnen met het bouwen van variables om herhalingen te voorkomen betreft
 
 ![image](https://user-images.githubusercontent.com/112856590/207597504-a56615f5-9b46-4a53-a70b-1a4e8ea6a729.png)
 
+Daarbij ben ik ook comments toe gaan voegen waar nodig.
 
+![image](https://user-images.githubusercontent.com/112856590/207599781-3c426528-ae05-4a27-af44-002b6bc23379.png)
 
-Voeg comments toe waar nodig
-Denk ik componenten (partials en blokken)
-Beschrijf in de wiki van de leertaak welke structuur jij toepast in jouw CSS bestand. Welke principes hanteer jij? Is er een bepaalde methode die je gebruikt?
