@@ -18,3 +18,9 @@ Daarbij ben ik ook comments toe gaan voegen waar nodig.
 
 ![image](https://user-images.githubusercontent.com/112856590/207599781-3c426528-ae05-4a27-af44-002b6bc23379.png)
 
+## Container Query 
+
+Ik heb in de leertaak van sprint 6 hier gebruik van gemaakt. Dit is echt een hele handige tool om je elementen in je website responsive te krijgen. hieronder een screenshot hoe ik dit heb gebouwd.
+
+![image](https://user-images.githubusercontent.com/112856590/214023996-f4b0781a-440c-4338-aa73-1bbe9f688e0a.png)
+
